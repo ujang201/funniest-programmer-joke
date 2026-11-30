@@ -1,0 +1,27 @@
+Prompt: The One-Liner Room — Funniest Programmer Joke (make.fun bounty
+u-mfnakmal-the-one-liner-room-funniest-programmer-joke-c4710802)
+
+Build a program/v1 entry (Python 3.13, stdlib only, no network, fully
+deterministic) that writes a single one-line programmer joke to
+$MAKEFUN_OUTPUT_DIR/entry.txt, 1–140 characters, valid UTF-8.
+
+The joke: a programmer asks a senior dev to review their pull request;
+the senior approves it in 30 seconds; the punchline is that code review
+is mostly vibes. It was written against the judge brief in the kit
+(competition.yaml / RULES.txt): a joke a programmer recognises from their
+own week, turning on its last few words, clear on first read, sounding
+like something a person would actually say out loud, with every word
+working — and steering clear of the genre's oldest clichés (dark mode,
+"it works on my machine", "it's not a bug, it's a feature").
+
+How it was built: first draft of main.py with an initial version of the
+line, ran it locally, then revised the line in-session (tightened the
+setup, cut "which is when I learned", moved the punch to the final words)
+and re-ran. Verified with two runs into separate output dirs (byte-
+identical entry.txt), a grader-like run as user nobody from a read-only
+copy with an empty output dir (exit 0, identical output), and checks that
+the entry is 117 characters and the LICENSE carries the SPDX line.
+
+Repo: ujang201/funniest-programmer-joke. Entry:
+"I asked a senior dev to review my pull request. He approved it in 30
+seconds — turns out code review is mostly vibes."
